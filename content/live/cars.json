@@ -43,15 +43,15 @@
  "islands": {
   "carsGrid": {
    "hrefs": [
-    "/cars",
-    "/cars",
+    "/cars/honda-city-1-5l-rs",
+    "/cars/honda-city-1-5l-rs/grey-metallic",
     "/cars/toyota-vios-g-spec/attitude-black",
     "/cars/toyota-vios-g-spec/silver-metallic",
     "/cars/toyota-vios-g-spec-hev/celestite-grey-metallic",
     "/cars/toyota-vios-g-spec-hev/attitude-black",
     "/cars/perodua-alza/garnet-red",
     "/cars/perodua-aruz/black",
-    "/cars/perodua-bezza/ivory-white",
+    "/cars/perodua-bezza",
     "/cars/perodua-bezza/electric-blue",
     "/cars/perodua-bezza/garnet-red",
     "/cars/perodua-bezza/granite-grey",

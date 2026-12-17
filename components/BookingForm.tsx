@@ -57,7 +57,7 @@ export default function BookingForm() {
   const { selectedCarId, setSelectedCarId } = ctx;
 
   useEffect(() => {
-    fetch("/api/home/car-dropdown-list/")
+    fetch("/api/home/car-dropdown-list")
       .then((r) => (r.ok ? r.json() : []))
       .then((list: DropdownCar[]) => {
         const seen = new Map<string, DropdownCar>();
@@ -79,7 +79,7 @@ export default function BookingForm() {
         }
       })
       .catch((e) => console.error("Failed to fetch cars:", e));
-    fetch(`/api/home/?t=${Date.now()}`, { cache: "no-store" })
+    fetch("/api/home")
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => d?.form_receiving_number && setReceiver(d.form_receiving_number))
       .catch(() => {});

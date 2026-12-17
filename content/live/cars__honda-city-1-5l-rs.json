@@ -1,32 +1,32 @@
 {
  "route": "/cars/honda-city-1-5l-rs",
  "head": {
-  "title": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
-  "description": "Rent a Honda City 1.5l RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "title": "Honda City 1.5L RS Rental KL | From RM150/day | Ventura Car Rental",
+  "description": "Rent a Honda City 1.5L RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
   "robots": "index, follow",
   "googlebot": "index, follow, max-image-preview:large",
-  "og:title": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
-  "og:description": "Rent a Honda City 1.5l RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:title": "Honda City 1.5L RS Rental KL | From RM150/day | Ventura Car Rental",
+  "og:description": "Rent a Honda City 1.5L RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
   "og:url": "https://www.venturacars.my/cars/honda-city-1-5l-rs",
   "og:site_name": "Ventura Car Rental",
   "og:locale": "en_MY",
   "og:image": "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
-  "og:image:alt": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "og:image:alt": "Honda City 1.5L RS Rental KL | From RM150/day | Ventura Car Rental",
   "og:type": "website",
   "twitter:card": "summary_large_image",
-  "twitter:title": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
-  "twitter:description": "Rent a Honda City 1.5l RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:title": "Honda City 1.5L RS Rental KL | From RM150/day | Ventura Car Rental",
+  "twitter:description": "Rent a Honda City 1.5L RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
   "twitter:image": "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
-  "twitter:image:alt": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "twitter:image:alt": "Honda City 1.5L RS Rental KL | From RM150/day | Ventura Car Rental",
   "canonical": "https://www.venturacars.my/cars/honda-city-1-5l-rs"
  },
  "jsonld": [
   {
    "@context": "https://schema.org",
    "@type": "Product",
-   "name": "Honda City 1.5l RS",
+   "name": "Honda City 1.5L RS",
    "sku": "honda-city-1-5l-rs",
-   "description": "Rent the Honda City 1.5l RS from Ventura Car Rental Malaysia — 5-seater sedan, petrol, automatic. Daily, weekly, and monthly rates available.",
+   "description": "Rent the Honda City 1.5L RS from Ventura Car Rental Malaysia — 5-seater sedan, petrol, automatic. Daily, weekly, and monthly rates available.",
    "image": [
     "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
     "https://admin.venturacars.my/media/car_gallery/IMG20260311165206.jpg",
@@ -112,7 +112,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Honda City 1.5l RS",
+     "name": "Honda City 1.5L RS",
      "item": "https://www.venturacars.my/cars/honda-city-1-5l-rs"
     }
    ]
@@ -121,7 +121,7 @@
  "islands": {
   "carDetail": {
    "type": "Sedan",
-   "title": "Honda City 1.5l RS",
+   "title": "Honda City 1.5L RS",
    "seats": 5,
    "fuelType": "Petrol",
    "years": "2025",
@@ -200,11 +200,11 @@
      ]
     }
    ],
-   "alt": "Honda City 1.5l RS",
+   "alt": "Honda City 1.5L RS",
    "priceRM": 150,
    "slug": "honda-city-1-5l-rs",
-   "initialColor": "$undefined"
+   "initialColor": null
   }
  },
- "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Honda City 1.5l RS</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-myvi\">Perodua Myvi <span class=\"text-gray-500\">— RM120/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec\">Toyota Vios G Spec <span class=\"text-gray-500\">— RM160/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Honda City 1.5L RS</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-myvi\">Perodua Myvi <span class=\"text-gray-500\">— RM120/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec\">Toyota Vios G Spec <span class=\"text-gray-500\">— RM160/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
 }

@@ -2,11 +2,11 @@
  "route": "/",
  "head": {
   "title": "Car Rental Kuala Lumpur | Self-Drive from RM120/day | Ventura",
-  "description": "Rent a car in Kuala Lumpur with Ventura. Clean vehicles, doorstep delivery, transparent pricing from RM120/day, and a 5.0-star rating from 73 Google reviews.",
+  "description": "Rent a car in Kuala Lumpur with Ventura. Clean vehicles, doorstep delivery, KLIA airport delivery and transparent pricing from RM120/day. Book on WhatsApp.",
   "robots": "index, follow",
   "googlebot": "index, follow, max-image-preview:large",
   "og:title": "Car Rental Kuala Lumpur | Self-Drive from RM120/day | Ventura",
-  "og:description": "Rent a car in Kuala Lumpur with Ventura. Clean vehicles, doorstep delivery, transparent pricing from RM120/day, and a 5.0-star rating from 73 Google reviews.",
+  "og:description": "Rent a car in Kuala Lumpur with Ventura. Clean vehicles, doorstep delivery, KLIA airport delivery and transparent pricing from RM120/day. Book on WhatsApp.",
   "og:url": "https://www.venturacars.my",
   "og:site_name": "Ventura Car Rental",
   "og:locale": "en_MY",
@@ -15,7 +15,7 @@
   "og:type": "website",
   "twitter:card": "summary_large_image",
   "twitter:title": "Car Rental Kuala Lumpur | Self-Drive from RM120/day | Ventura",
-  "twitter:description": "Rent a car in Kuala Lumpur with Ventura. Clean vehicles, doorstep delivery, transparent pricing from RM120/day, and a 5.0-star rating from 73 Google reviews.",
+  "twitter:description": "Rent a car in Kuala Lumpur with Ventura. Clean vehicles, doorstep delivery, KLIA airport delivery and transparent pricing from RM120/day. Book on WhatsApp.",
   "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
   "twitter:image:alt": "Car Rental Kuala Lumpur | Self-Drive from RM120/day | Ventura",
   "canonical": "https://www.venturacars.my"
@@ -47,10 +47,41 @@
     "streetAddress": "Residensi Tribeca, Level 6 & 7, 215 Jalan Imbi",
     "postalCode": "55100"
    },
-   "areaServed": {
-    "@type": "Country",
-    "name": "Malaysia"
-   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Kuala Lumpur"
+    },
+    {
+     "@type": "City",
+     "name": "Petaling Jaya"
+    },
+    {
+     "@type": "City",
+     "name": "Subang Jaya"
+    },
+    {
+     "@type": "City",
+     "name": "Shah Alam"
+    },
+    {
+     "@type": "City",
+     "name": "Putrajaya"
+    },
+    {
+     "@type": "City",
+     "name": "Sepang"
+    },
+    {
+     "@type": "Airport",
+     "name": "Kuala Lumpur International Airport (KLIA)",
+     "iataCode": "KUL"
+    },
+    {
+     "@type": "State",
+     "name": "Selangor"
+    }
+   ],
    "parentOrganization": {
     "@id": "https://www.venturacars.my/#organization"
    },
@@ -67,7 +98,46 @@
     ],
     "opens": "00:00",
     "closes": "23:59"
-   }
+   },
+   "knowsLanguage": [
+    "en",
+    "ms",
+    "zh"
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Car rental at KLIA"
+     },
+     "url": "https://www.venturacars.my/car-rental-klia"
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Monthly car rental in Kuala Lumpur"
+     },
+     "url": "https://www.venturacars.my/monthly-car-rental-kuala-lumpur"
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Car rental in Petaling Jaya"
+     },
+     "url": "https://www.venturacars.my/car-rental-petaling-jaya"
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Car rental in Bukit Bintang and KLCC"
+     },
+     "url": "https://www.venturacars.my/car-rental-bukit-bintang"
+    }
+   ]
   }
  ],
  "islands": {},

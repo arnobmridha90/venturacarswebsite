@@ -10,3 +10,6 @@
 .gallery-skeleton-icon{color:#fff3;animation:2s ease-in-out infinite vpulse}
 @keyframes vshimmer{0%{transform:translate(-100%)}to{transform:translate(100%)}}
 @keyframes vpulse{0%,to{opacity:.4}50%{opacity:.8}}
+/* Utility classes used by the new SEO sections that the old CSS build did not contain. */
+@media (min-width:48rem){.md\:mb-10{margin-bottom:calc(var(--spacing)*10)}.md\:mt-20{margin-top:calc(var(--spacing)*20)}.md\:mt-5{margin-top:calc(var(--spacing)*5)}}
+@media (min-width:64rem){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
