@@ -1,0 +1,210 @@
+{
+ "route": "/cars/honda-city-1-5l-rs/grey-metallic",
+ "head": {
+  "title": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "description": "Rent a Honda City 1.5l RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "og:description": "Rent a Honda City 1.5l RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:url": "https://www.venturacars.my/cars/honda-city-1-5l-rs",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
+  "og:image:alt": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "twitter:description": "Rent a Honda City 1.5l RS in Kuala Lumpur from RM150/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:image": "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
+  "twitter:image:alt": "Honda City 1.5l RS Rental KL | From RM150/day | Ventura Car Rental",
+  "canonical": "https://www.venturacars.my/cars/honda-city-1-5l-rs"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "Honda City 1.5l RS",
+   "sku": "honda-city-1-5l-rs",
+   "description": "Rent the Honda City 1.5l RS from Ventura Car Rental Malaysia — 5-seater sedan, petrol, automatic. Daily, weekly, and monthly rates available.",
+   "image": [
+    "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG20260311165206.jpg",
+    "https://admin.venturacars.my/media/car_gallery/1_KW9F2jL.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/2_Z6kvWFj.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/3_UGzDuzW.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/5_Qyw3SRl.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/IMG20260311164803.jpg",
+    "https://admin.venturacars.my/media/car_gallery/vlcsnap-2026-04-19-15h14m33s642.png",
+    "https://admin.venturacars.my/media/car_gallery/8.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/IMG20260311163643.jpg",
+    "https://admin.venturacars.my/media/car_images/2_u6epbF7.jpg",
+    "https://admin.venturacars.my/media/car_gallery/2.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/1.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/3.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/4.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/5.jpeg",
+    "https://admin.venturacars.my/media/car_gallery/6.jpeg"
+   ],
+   "url": "https://www.venturacars.my/cars/honda-city-1-5l-rs",
+   "brand": {
+    "@type": "Brand",
+    "name": "Honda"
+   },
+   "category": "Car Rental",
+   "color": "Grey Metallic",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Seating Capacity",
+     "value": "5"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Fuel Type",
+     "value": "Petrol"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Transmission",
+     "value": "Automatic"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.venturacars.my/cars/honda-city-1-5l-rs",
+    "priceCurrency": "MYR",
+    "price": 150,
+    "priceValidUntil": "2027-03-17",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 150,
+     "priceCurrency": "MYR",
+     "unitCode": "DAY",
+     "referenceQuantity": {
+      "@type": "QuantitativeValue",
+      "value": 1,
+      "unitCode": "DAY"
+     }
+    },
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://www.venturacars.my/#business"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Honda City 1.5l RS",
+     "item": "https://www.venturacars.my/cars/honda-city-1-5l-rs"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carDetail": {
+   "type": "Sedan",
+   "title": "Honda City 1.5l RS",
+   "seats": 5,
+   "fuelType": "Petrol",
+   "years": "2025",
+   "colorGroups": [
+    {
+     "color": "Grey Metallic",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/IMG20260311165104.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG20260311165206.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG20260311165206.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/1_KW9F2jL.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/1_KW9F2jL.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/2_Z6kvWFj.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/2_Z6kvWFj.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/3_UGzDuzW.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/3_UGzDuzW.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/5_Qyw3SRl.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/5_Qyw3SRl.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG20260311164803.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG20260311164803.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/vlcsnap-2026-04-19-15h14m33s642.png",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/vlcsnap-2026-04-19-15h14m33s642.png"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/8.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/8.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG20260311163643.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG20260311163643.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_images/2_u6epbF7.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/2_u6epbF7.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/2.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/2.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/1.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/1.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/3.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/3.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/4.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/4.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/5.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/5.jpeg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/6.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/6.jpeg"
+      }
+     ]
+    }
+   ],
+   "alt": "Honda City 1.5l RS",
+   "priceRM": 150,
+   "slug": "honda-city-1-5l-rs",
+   "initialColor": "Grey Metallic"
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Honda City 1.5l RS</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-myvi\">Perodua Myvi <span class=\"text-gray-500\">— RM120/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec\">Toyota Vios G Spec <span class=\"text-gray-500\">— RM160/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+}

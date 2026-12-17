@@ -1,0 +1,31 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://www.venturacars.my/#organization",
+ "name": "Ventura Car Rental",
+ "legalName": "Orbique Global Sdn. Bhd.",
+ "url": "https://www.venturacars.my",
+ "logo": "https://www.venturacars.my/logo-light.png",
+ "description": "Ventura Car Rental is a Kuala Lumpur-based self-drive car rental service offering daily, weekly, and monthly rentals across Malaysia.",
+ "identifier": {
+  "@type": "PropertyValue",
+  "name": "SSM Registration Number",
+  "value": "1648007-D"
+ },
+ "sameAs": [
+  "https://www.facebook.com/venturacarrent",
+  "https://www.instagram.com/venturacarrentals.my",
+  "https://maps.google.com/?cid=16507718038016334412"
+ ],
+ "contactPoint": {
+  "@type": "ContactPoint",
+  "contactType": "customer service",
+  "telephone": "+60173167403",
+  "email": "support@venturacars.my",
+  "areaServed": "MY",
+  "availableLanguage": [
+   "en",
+   "ms"
+  ]
+ }
+}

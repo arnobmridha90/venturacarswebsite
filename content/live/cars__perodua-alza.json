@@ -1,0 +1,130 @@
+{
+ "route": "/cars/perodua-alza",
+ "head": {
+  "title": "Perodua Alza Rental KL | From RM200/day | Ventura Car Rental",
+  "description": "Rent a Perodua Alza in Kuala Lumpur from RM200/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Perodua Alza Rental KL | From RM200/day | Ventura Car Rental",
+  "og:description": "Rent a Perodua Alza in Kuala Lumpur from RM200/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:url": "https://www.venturacars.my/cars/perodua-alza",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://admin.venturacars.my/media/car_images/M3015M_3.jpg",
+  "og:image:alt": "Perodua Alza Rental KL | From RM200/day | Ventura Car Rental",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Perodua Alza Rental KL | From RM200/day | Ventura Car Rental",
+  "twitter:description": "Rent a Perodua Alza in Kuala Lumpur from RM200/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:image": "https://admin.venturacars.my/media/car_images/M3015M_3.jpg",
+  "twitter:image:alt": "Perodua Alza Rental KL | From RM200/day | Ventura Car Rental",
+  "canonical": "https://www.venturacars.my/cars/perodua-alza"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "Perodua Alza",
+   "sku": "perodua-alza",
+   "description": "Rent the Perodua Alza from Ventura Car Rental Malaysia — 7-seater mpv, petrol, automatic. Daily, weekly, and monthly rates available.",
+   "image": [
+    "https://admin.venturacars.my/media/car_images/M3015M_3.jpg"
+   ],
+   "url": "https://www.venturacars.my/cars/perodua-alza",
+   "brand": {
+    "@type": "Brand",
+    "name": "Perodua"
+   },
+   "category": "Car Rental",
+   "color": "Garnet Red",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Seating Capacity",
+     "value": "7"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Fuel Type",
+     "value": "Petrol"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Transmission",
+     "value": "Automatic"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.venturacars.my/cars/perodua-alza",
+    "priceCurrency": "MYR",
+    "price": 200,
+    "priceValidUntil": "2027-03-17",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 200,
+     "priceCurrency": "MYR",
+     "unitCode": "DAY",
+     "referenceQuantity": {
+      "@type": "QuantitativeValue",
+      "value": 1,
+      "unitCode": "DAY"
+     }
+    },
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://www.venturacars.my/#business"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Perodua Alza",
+     "item": "https://www.venturacars.my/cars/perodua-alza"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carDetail": {
+   "type": "MPV",
+   "title": "Perodua Alza",
+   "seats": 7,
+   "fuelType": "Petrol",
+   "years": "2024",
+   "colorGroups": [
+    {
+     "color": "Garnet Red",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/M3015M_3.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/M3015M_3.jpg"
+      }
+     ]
+    }
+   ],
+   "alt": "Perodua Alza",
+   "priceRM": 200,
+   "slug": "perodua-alza",
+   "initialColor": "$undefined"
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Perodua Alza</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec\">Toyota Vios G Spec <span class=\"text-gray-500\">— RM160/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-aruz\">Perodua Aruz <span class=\"text-gray-500\">— RM220/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+}

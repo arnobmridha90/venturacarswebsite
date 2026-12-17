@@ -1,0 +1,185 @@
+{
+ "route": "/cars/perodua-aruz/black",
+ "head": {
+  "title": "Perodua Aruz Rental KL | From RM220/day | Ventura Car Rental",
+  "description": "Rent a Perodua Aruz in Kuala Lumpur from RM220/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Perodua Aruz Rental KL | From RM220/day | Ventura Car Rental",
+  "og:description": "Rent a Perodua Aruz in Kuala Lumpur from RM220/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:url": "https://www.venturacars.my/cars/perodua-aruz",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://admin.venturacars.my/media/car_images/IMG-20260829-WA0043.jpg",
+  "og:image:alt": "Perodua Aruz Rental KL | From RM220/day | Ventura Car Rental",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Perodua Aruz Rental KL | From RM220/day | Ventura Car Rental",
+  "twitter:description": "Rent a Perodua Aruz in Kuala Lumpur from RM220/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:image": "https://admin.venturacars.my/media/car_images/IMG-20260829-WA0043.jpg",
+  "twitter:image:alt": "Perodua Aruz Rental KL | From RM220/day | Ventura Car Rental",
+  "canonical": "https://www.venturacars.my/cars/perodua-aruz"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "Perodua Aruz",
+   "sku": "perodua-aruz",
+   "description": "Rent the Perodua Aruz from Ventura Car Rental Malaysia — 7-seater mpv, petrol, automatic. Daily, weekly, and monthly rates available.",
+   "image": [
+    "https://admin.venturacars.my/media/car_images/IMG-20260829-WA0043.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0046.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0044.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0045.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0047.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0048.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0049.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0050.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0051.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0052.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0053.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0054.jpg"
+   ],
+   "url": "https://www.venturacars.my/cars/perodua-aruz",
+   "brand": {
+    "@type": "Brand",
+    "name": "Perodua"
+   },
+   "category": "Car Rental",
+   "color": "Black",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Seating Capacity",
+     "value": "7"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Fuel Type",
+     "value": "Petrol"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Transmission",
+     "value": "Automatic"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.venturacars.my/cars/perodua-aruz",
+    "priceCurrency": "MYR",
+    "price": 220,
+    "priceValidUntil": "2027-03-17",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 220,
+     "priceCurrency": "MYR",
+     "unitCode": "DAY",
+     "referenceQuantity": {
+      "@type": "QuantitativeValue",
+      "value": 1,
+      "unitCode": "DAY"
+     }
+    },
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://www.venturacars.my/#business"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Perodua Aruz",
+     "item": "https://www.venturacars.my/cars/perodua-aruz"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carDetail": {
+   "type": "MPV",
+   "title": "Perodua Aruz",
+   "seats": 7,
+   "fuelType": "Petrol",
+   "years": "2026",
+   "colorGroups": [
+    {
+     "color": "Black",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/IMG-20260829-WA0043.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/IMG-20260829-WA0043.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0046.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0046.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0044.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0044.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0045.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0045.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0047.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0047.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0048.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0048.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0049.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0049.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0050.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0050.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0051.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0051.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0052.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0052.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0053.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0053.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0054.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20260829-WA0054.jpg"
+      }
+     ]
+    }
+   ],
+   "alt": "Perodua Aruz",
+   "priceRM": 220,
+   "slug": "perodua-aruz",
+   "initialColor": "Black"
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Perodua Aruz</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec-hev\">Toyota Vios G Spec HEV <span class=\"text-gray-500\">— RM200/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-alza\">Perodua Alza <span class=\"text-gray-500\">— RM200/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+}

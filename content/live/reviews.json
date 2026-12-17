@@ -1,0 +1,59 @@
+{
+ "route": "/reviews",
+ "head": {
+  "title": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "description": "Browse photos from real Ventura Car Rental customers picking up their cars across Malaysia — from KLIA arrivals to city drives.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "og:description": "Browse photos from real Ventura Car Rental customers picking up their cars across Malaysia — from KLIA arrivals to city drives.",
+  "og:url": "https://www.venturacars.my/reviews",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "og:image:alt": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "twitter:description": "Browse photos from real Ventura Car Rental customers picking up their cars across Malaysia — from KLIA arrivals to city drives.",
+  "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "twitter:image:alt": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "canonical": "https://www.venturacars.my/reviews"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Reviews",
+     "item": "https://www.venturacars.my/reviews"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "reviewPhotos": {
+   "reviews": [
+    {
+     "id": 2,
+     "name": "Renter from KL",
+     "review": "-",
+     "rating": 5,
+     "serial": 0,
+     "photo": "https://admin.venturacars.my/media/home/reviews/ADD9F93A-F4CE-4D1C-9FA5-A85B5644261C.JPEG",
+     "date": "2026-06-11"
+    }
+   ]
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8\"><p class=\"text-center text-gray-500 text-sm mb-6\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/\">Home</a><span class=\"mx-2\">/</span><span class=\"text-white\">Reviews</span></p></div><div class=\"mb-6 md:mb-12 text-center flex flex-col items-center\"><span class=\"badge-eyebrow mb-5\"><span class=\"badge-eyebrow-dot\"></span>Customer Gallery</span><h1 class=\"text-2xl md:text-5xl font-semibold text-white mb-2 md:mb-4 tracking-tight\">Happy Customers</h1><p class=\"text-sm md:text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed\">Real renters across Malaysia, from KLIA airport pickups to city drives.</p></div><div data-island=\"reviewPhotos\"></div></div></main>"
+}

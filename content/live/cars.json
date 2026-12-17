@@ -1,0 +1,64 @@
+{
+ "route": "/cars",
+ "head": {
+  "title": "Rent a Car in Kuala Lumpur | Sedans, MPVs & More | Ventura",
+  "description": "Browse our rental fleet in Malaysia, from compact city cars to family vehicles and SUVs, all clean, well-maintained, and ready to book.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Rent a Car in Kuala Lumpur | Sedans, MPVs & More | Ventura",
+  "og:description": "Browse our rental fleet in Malaysia, from compact city cars to family vehicles and SUVs, all clean, well-maintained, and ready to book.",
+  "og:url": "https://www.venturacars.my/cars",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "og:image:alt": "Rent a Car in Kuala Lumpur | Sedans, MPVs & More | Ventura",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Rent a Car in Kuala Lumpur | Sedans, MPVs & More | Ventura",
+  "twitter:description": "Browse our rental fleet in Malaysia, from compact city cars to family vehicles and SUVs, all clean, well-maintained, and ready to book.",
+  "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "twitter:image:alt": "Rent a Car in Kuala Lumpur | Sedans, MPVs & More | Ventura",
+  "canonical": "https://www.venturacars.my/cars"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carsGrid": {
+   "hrefs": [
+    "/cars",
+    "/cars",
+    "/cars/toyota-vios-g-spec/attitude-black",
+    "/cars/toyota-vios-g-spec/silver-metallic",
+    "/cars/toyota-vios-g-spec-hev/celestite-grey-metallic",
+    "/cars/toyota-vios-g-spec-hev/attitude-black",
+    "/cars/perodua-alza/garnet-red",
+    "/cars/perodua-aruz/black",
+    "/cars/perodua-bezza/ivory-white",
+    "/cars/perodua-bezza/electric-blue",
+    "/cars/perodua-bezza/garnet-red",
+    "/cars/perodua-bezza/granite-grey",
+    "/cars/perodua-myvi/granite-grey",
+    "/cars/perodua-myvi/lava-red"
+   ]
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8\"><p class=\"text-center text-gray-500 text-sm mb-6\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/\">Home</a><span class=\"mx-2\">/</span><span class=\"text-white\">Our Cars</span></p></div><div><div class=\"mb-6 md:mb-12 text-center flex flex-col items-center\"><span class=\"badge-eyebrow mb-5\"><span class=\"badge-eyebrow-dot\"></span>Our Fleet</span><h1 class=\"text-2xl md:text-5xl font-semibold text-white mb-2 md:mb-4 tracking-tight\">Our Cars</h1><p class=\"text-sm md:text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed\">Browse our rental fleet in Malaysia, from compact city cars to family vehicles and SUVs, all clean, well-maintained, and ready to book.</p></div></div><div data-island=\"carsGrid\"></div><div class=\"text-center mt-20\"><p class=\"text-gray-400 mb-4\">Don't see exactly what you need?</p><a class=\"btn btn-rounded btn-glow inline-block\" href=\"https://wa.me/+60173167403\" rel=\"noopener noreferrer\" target=\"_blank\">Get a Custom Quote</a></div></div></main>"
+}

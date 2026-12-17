@@ -1,0 +1,235 @@
+{
+ "route": "/cars/toyota-vios-g-spec/attitude-black",
+ "head": {
+  "title": "Toyota Vios G Spec Rental KL | From RM160/day | Ventura Car Rental",
+  "description": "Rent a Toyota Vios G Spec in Kuala Lumpur from RM160/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Toyota Vios G Spec Rental KL | From RM160/day | Ventura Car Rental",
+  "og:description": "Rent a Toyota Vios G Spec in Kuala Lumpur from RM160/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:url": "https://www.venturacars.my/cars/toyota-vios-g-spec",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://admin.venturacars.my/media/car_images/1_-_Copy.jpg",
+  "og:image:alt": "Toyota Vios G Spec Rental KL | From RM160/day | Ventura Car Rental",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Toyota Vios G Spec Rental KL | From RM160/day | Ventura Car Rental",
+  "twitter:description": "Rent a Toyota Vios G Spec in Kuala Lumpur from RM160/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:image": "https://admin.venturacars.my/media/car_images/1_-_Copy.jpg",
+  "twitter:image:alt": "Toyota Vios G Spec Rental KL | From RM160/day | Ventura Car Rental",
+  "canonical": "https://www.venturacars.my/cars/toyota-vios-g-spec"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "Toyota Vios G Spec",
+   "sku": "toyota-vios-g-spec",
+   "description": "Rent the Toyota Vios G Spec from Ventura Car Rental Malaysia — 5-seater sedan, petrol, automatic. Daily, weekly, and monthly rates available.",
+   "image": [
+    "https://admin.venturacars.my/media/car_images/1_-_Copy.jpg",
+    "https://admin.venturacars.my/media/car_gallery/2_B8RGULL.jpg",
+    "https://admin.venturacars.my/media/car_gallery/3_0xARyvQ.jpg",
+    "https://admin.venturacars.my/media/car_gallery/4_ddvdqlz.jpg",
+    "https://admin.venturacars.my/media/car_gallery/5_pMEmKrY.jpg",
+    "https://admin.venturacars.my/media/car_gallery/6.jpg",
+    "https://admin.venturacars.my/media/car_gallery/7_IfcHBs6.jpg",
+    "https://admin.venturacars.my/media/car_gallery/8_lsXeoVa.jpg",
+    "https://admin.venturacars.my/media/car_gallery/9_nwkjNR1.jpg",
+    "https://admin.venturacars.my/media/car_gallery/11.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG20260311162820.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20250810-WA0007_pHYJMs0.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG-20250810-WA0003.jpg",
+    "https://admin.venturacars.my/media/car_images/IMG_1031_Go02Hed.jpg",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1025.webp",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1026.webp",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1031.webp",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1033.webp",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1038.webp",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1041.webp",
+    "https://admin.venturacars.my/media/car_gallery/IMG_1054.webp"
+   ],
+   "url": "https://www.venturacars.my/cars/toyota-vios-g-spec",
+   "brand": {
+    "@type": "Brand",
+    "name": "Toyota"
+   },
+   "category": "Car Rental",
+   "color": "Attitude Black, Silver Metallic",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Seating Capacity",
+     "value": "5"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Fuel Type",
+     "value": "Petrol"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Transmission",
+     "value": "Automatic"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.venturacars.my/cars/toyota-vios-g-spec",
+    "priceCurrency": "MYR",
+    "price": 160,
+    "priceValidUntil": "2027-03-17",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 160,
+     "priceCurrency": "MYR",
+     "unitCode": "DAY",
+     "referenceQuantity": {
+      "@type": "QuantitativeValue",
+      "value": 1,
+      "unitCode": "DAY"
+     }
+    },
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://www.venturacars.my/#business"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Toyota Vios G Spec",
+     "item": "https://www.venturacars.my/cars/toyota-vios-g-spec"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carDetail": {
+   "type": "Sedan",
+   "title": "Toyota Vios G Spec",
+   "seats": 5,
+   "fuelType": "Petrol",
+   "years": "2024, 2025",
+   "colorGroups": [
+    {
+     "color": "Black",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/1_-_Copy.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/1_-_Copy.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/2_B8RGULL.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/2_B8RGULL.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/3_0xARyvQ.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/3_0xARyvQ.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/4_ddvdqlz.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/4_ddvdqlz.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/5_pMEmKrY.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/5_pMEmKrY.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/6.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/6.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/7_IfcHBs6.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/7_IfcHBs6.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/8_lsXeoVa.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/8_lsXeoVa.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/9_nwkjNR1.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/9_nwkjNR1.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/11.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/11.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG20260311162820.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG20260311162820.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20250810-WA0007_pHYJMs0.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20250810-WA0007_pHYJMs0.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG-20250810-WA0003.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG-20250810-WA0003.jpg"
+      }
+     ]
+    },
+    {
+     "color": "SILVER",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/IMG_1031_Go02Hed.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/IMG_1031_Go02Hed.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1025.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1025.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1026.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1026.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1031.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1031.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1033.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1033.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1038.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1038.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1041.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1041.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/IMG_1054.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/IMG_1054.webp"
+      }
+     ]
+    }
+   ],
+   "alt": "Toyota Vios G Spec",
+   "priceRM": 160,
+   "slug": "toyota-vios-g-spec",
+   "initialColor": "Black"
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Toyota Vios G Spec</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/honda-city-1-5l-rs\">Honda City 1.5l RS <span class=\"text-gray-500\">— RM150/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec-hev\">Toyota Vios G Spec HEV <span class=\"text-gray-500\">— RM200/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+}

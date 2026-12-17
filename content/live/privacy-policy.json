@@ -1,0 +1,45 @@
+{
+ "route": "/privacy-policy",
+ "head": {
+  "title": "Privacy Policy | Ventura Car",
+  "description": "Ventura Car Rental's privacy policy: what personal data we collect, how cookies and analytics are used, your data security rights, and how to request deletion.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Privacy Policy | Ventura Car",
+  "og:description": "Ventura Car Rental's privacy policy: what personal data we collect, how cookies and analytics are used, your data security rights, and how to request deletion.",
+  "og:url": "https://www.venturacars.my/privacy-policy",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "og:image:alt": "Privacy Policy | Ventura Car",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Privacy Policy | Ventura Car",
+  "twitter:description": "Ventura Car Rental's privacy policy: what personal data we collect, how cookies and analytics are used, your data security rights, and how to request deletion.",
+  "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "twitter:image:alt": "Privacy Policy | Ventura Car",
+  "canonical": "https://www.venturacars.my/privacy-policy"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Privacy Policy",
+     "item": "https://www.venturacars.my/privacy-policy"
+    }
+   ]
+  }
+ ],
+ "islands": {},
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8\"><p class=\"text-center text-gray-500 text-sm mb-6\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/\">Home</a><span class=\"mx-2\">/</span><span class=\"text-white\">Privacy Policy</span></p></div><div class=\"mb-6 md:mb-12 text-center\"><h1 class=\"text-2xl md:text-5xl font-bold text-white mb-2\">Privacy Policy</h1><p class=\"text-sm md:text-lg text-gray-300\">Last updated: May 2026</p></div><div class=\"prose prose-sm md:prose-lg max-w-3xl mx-auto text-gray-300\"><section class=\"mb-8\"><h2 class=\"text-lg md:text-2xl font-bold text-white mb-3\">1. Information We Collect</h2><p>We only collect personal information that you voluntarily provide to us when you make a booking or contact us. This includes your name, contact details, identification, and payment information. We do not secretly gather personal data without your knowledge.</p></section><section class=\"mb-8\"><h2 class=\"text-lg md:text-2xl font-bold text-white mb-3\">2. Cookies &amp; Analytics</h2><p>We use third-party analytical cookies, specifically from <strong>Google</strong> and <strong>Facebook</strong>, to understand how users interact with our website and to improve our marketing efforts. These tools collect standard, anonymous usage data. You can manage or disable these cookies through your browser settings.</p></section><section class=\"mb-8\"><h2 class=\"text-lg md:text-2xl font-bold text-white mb-3\">3. How We Use &amp; Share Your Data</h2><p>Your information is strictly used to process your car rentals, provide customer support, and communicate with you. <strong>We do not sell your personal data.</strong> We only share it with essential third-party service providers (like secure payment processors) necessary to fulfill your booking.</p></section><section class=\"mb-8\"><h2 class=\"text-lg md:text-2xl font-bold text-white mb-3\">4. Data Security &amp; Your Rights</h2><p>We use industry-standard security measures to protect your information. You have the right to access, update, or request the deletion of your personal data at any time by contacting us.</p></section><section class=\"bg-blue-900 p-5 rounded-lg border border-blue-700 text-xs md:text-sm\"><p class=\"m-0 text-gray-300\">By using Ventura Car's services, you acknowledge that you have read and agree to this Privacy Policy.</p></section><div class=\"mb-12 mt-16 pt-10 border-t border-gray-700 text-center\"><h2 class=\"text-2xl mt-8 md:text-5xl font-bold text-white mb-2\">Data Deletion</h2><p class=\"text-sm md:text-lg text-gray-300\">Last updated: May 2026</p></div><section class=\"mb-8\"><h3 class=\"text-lg md:text-2xl font-bold text-white mb-3\">1. Your Right to Delete</h3><p>We respect your privacy and your right to be forgotten. You can request deletion of all your personal data at any time, and we will process your request promptly. Simply provide us with your booking details, and we'll handle the rest.</p></section><section class=\"mb-8\"><h3 class=\"text-lg md:text-2xl font-bold text-white mb-3\">2. What Gets Deleted</h3><p>When you request data deletion, we will remove your personal information from our systems, including your name, contact details, identification documents, payment information, and booking history. All your data will be permanently erased.</p></section><section class=\"mb-8\"><h3 class=\"text-lg md:text-2xl font-bold text-white mb-3\">3. How to Request Deletion</h3><p>Requesting data deletion is simple. Just email us or WhatsApp us with your booking details, and we'll take care of everything. Our team will confirm the deletion once it's complete.</p></section><section class=\"mb-10\"><h3 class=\"text-lg md:text-2xl font-bold text-white mb-3\">4. Processing Time</h3><p>We aim to process all data deletion requests within 7 business days. Once your data has been deleted, you will receive a confirmation email. Please note that some information may be retained for legal or accounting purposes as required by law.</p></section><section class=\"bg-blue-900 p-5 rounded-lg border border-blue-700 text-xs md:text-sm\"><p class=\"m-0 text-gray-300\">We take your privacy seriously. Your data deletion request will be processed securely and confidentially. Once deleted, your information cannot be recovered.</p></section><section class=\"mt-10\"><h2 class=\"text-lg md:text-2xl font-bold text-white mb-4\">Contact Us</h2><div class=\"bg-gray-900 p-6 rounded-lg border border-gray-700\"><p class=\"text-white mb-1\"><strong>Ventura Car</strong></p><p class=\"text-gray-300 mb-1\">Email: privacy@venturacars.my</p><p class=\"text-gray-300 mb-1\">Support: support@venturacars.my</p><p class=\"text-gray-300 mb-1\">WhatsApp: +60173167403</p><p class=\"text-gray-300\">Phone: +60173167403</p></div><p class=\"mt-4\">For privacy questions or to request data deletion, please include your booking reference number and the email address associated with your account. Our team will confirm and complete the process shortly.</p></section></div></div></main>"
+}

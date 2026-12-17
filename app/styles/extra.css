@@ -1,0 +1,12 @@
+/* Styles that were scoped inside components on the old site, plus small additions. */
+.ventura-gallery .image-gallery-content .image-gallery-slide .image-gallery-image{object-fit:contain;max-height:80vh;margin:0 auto;width:auto!important}
+.ventura-gallery .image-gallery-icon{color:#fff;transition:color .2s}
+.ventura-gallery .image-gallery-icon:hover{color:var(--primary-red)}
+.ventura-gallery .image-gallery-thumbnail.active,.ventura-gallery .image-gallery-thumbnail:focus,.ventura-gallery .image-gallery-thumbnail:hover{border:3px solid var(--primary-red)}
+.ventura-gallery .image-gallery-thumbnails-wrapper{margin-top:20px}
+.ventura-gallery .image-gallery-image-wrapper{justify-content:center;align-items:center;min-height:300px;display:flex;position:relative}
+.gallery-skeleton{background:linear-gradient(135deg,#1a1a1a 0%,#2d2d2d 100%);border-radius:8px;justify-content:center;align-items:center;display:flex;position:absolute;inset:0;overflow:hidden}
+.gallery-skeleton-shimmer{background:linear-gradient(90deg,#0000 0%,#ffffff0d 50%,#0000 100%);animation:1.5s infinite vshimmer;position:absolute;inset:0}
+.gallery-skeleton-icon{color:#fff3;animation:2s ease-in-out infinite vpulse}
+@keyframes vshimmer{0%{transform:translate(-100%)}to{transform:translate(100%)}}
+@keyframes vpulse{0%,to{opacity:.4}50%{opacity:.8}}

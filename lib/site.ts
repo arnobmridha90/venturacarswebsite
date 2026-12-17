@@ -1,0 +1,9 @@
+export const SITE_URL = "https://www.venturacars.my";
+export const WHATSAPP_NUMBER = "60173167403";
+export const WHATSAPP_URL = "https://wa.me/+60173167403";
+export const GA4_ID = "G-1Q0BKQM13N";
+export const ADS_ID = "AW-17901412137";
+export const ADS_WHATSAPP_CONVERSION = "AW-17901412137/8aDQCITItc4dEKm-h9hC";
+export const ADS_BOOKING_CONVERSION = "AW-17901412137/H09GCIHItc4dEKm-h9hC";
+export const META_PIXEL_ID = "1574887766864060";
+export const AHREFS_KEY = "E5Z8cmIh+yhGMxTbD/GA9g";

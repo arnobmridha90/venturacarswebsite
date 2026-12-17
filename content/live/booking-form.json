@@ -1,0 +1,45 @@
+{
+ "route": "/booking-form",
+ "head": {
+  "title": "Booking Form | Ventura Car Rental Malaysia",
+  "description": "Reserve your Ventura rental car — pick your dates, choose your car, and send your booking request straight to WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Booking Form | Ventura Car Rental Malaysia",
+  "og:description": "Reserve your Ventura rental car — pick your dates, choose your car, and send your booking request straight to WhatsApp.",
+  "og:url": "https://www.venturacars.my/booking-form",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "og:image:alt": "Booking Form | Ventura Car Rental Malaysia",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Booking Form | Ventura Car Rental Malaysia",
+  "twitter:description": "Reserve your Ventura rental car — pick your dates, choose your car, and send your booking request straight to WhatsApp.",
+  "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "twitter:image:alt": "Booking Form | Ventura Car Rental Malaysia",
+  "canonical": "https://www.venturacars.my/booking-form"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Booking Form",
+     "item": "https://www.venturacars.my/booking-form"
+    }
+   ]
+  }
+ ],
+ "islands": {},
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8\"><p class=\"text-center text-gray-500 text-sm mb-6\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/\">Home</a><span class=\"mx-2\">/</span><span class=\"text-white\">Booking Form</span></p></div><div data-island=\"bookingForm\"></div></div></main>"
+}

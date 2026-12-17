@@ -1,0 +1,240 @@
+{
+ "route": "/cars/perodua-bezza",
+ "head": {
+  "title": "Perodua Bezza Rental KL | From RM120/day | Ventura Car Rental",
+  "description": "Rent a Perodua Bezza in Kuala Lumpur from RM120/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Perodua Bezza Rental KL | From RM120/day | Ventura Car Rental",
+  "og:description": "Rent a Perodua Bezza in Kuala Lumpur from RM120/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:url": "https://www.venturacars.my/cars/perodua-bezza",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://admin.venturacars.my/media/car_images/VQQ_1.png",
+  "og:image:alt": "Perodua Bezza Rental KL | From RM120/day | Ventura Car Rental",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Perodua Bezza Rental KL | From RM120/day | Ventura Car Rental",
+  "twitter:description": "Rent a Perodua Bezza in Kuala Lumpur from RM120/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:image": "https://admin.venturacars.my/media/car_images/VQQ_1.png",
+  "twitter:image:alt": "Perodua Bezza Rental KL | From RM120/day | Ventura Car Rental",
+  "canonical": "https://www.venturacars.my/cars/perodua-bezza"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "Perodua Bezza",
+   "sku": "perodua-bezza",
+   "description": "Rent the Perodua Bezza from Ventura Car Rental Malaysia — 5-seater sedan, petrol, automatic. Daily, weekly, and monthly rates available.",
+   "image": [
+    "https://admin.venturacars.my/media/car_images/VQQ_1.png",
+    "https://admin.venturacars.my/media/car_gallery/1.png",
+    "https://admin.venturacars.my/media/car_gallery/2.jpg",
+    "https://admin.venturacars.my/media/car_gallery/3.jpg",
+    "https://admin.venturacars.my/media/car_gallery/4.jpg",
+    "https://admin.venturacars.my/media/car_gallery/5.jpg",
+    "https://admin.venturacars.my/media/car_gallery/7.jpg",
+    "https://admin.venturacars.my/media/car_gallery/8.jpg",
+    "https://admin.venturacars.my/media/car_gallery/8_2PVdlXo.jpg",
+    "https://admin.venturacars.my/media/car_gallery/9.jpg",
+    "https://admin.venturacars.my/media/car_gallery/10.png",
+    "https://admin.venturacars.my/media/car_images/1_4PKvGSw.webp",
+    "https://admin.venturacars.my/media/car_gallery/2.webp",
+    "https://admin.venturacars.my/media/car_gallery/3.webp",
+    "https://admin.venturacars.my/media/car_gallery/4.webp",
+    "https://admin.venturacars.my/media/car_gallery/5.webp",
+    "https://admin.venturacars.my/media/car_gallery/6.webp",
+    "https://admin.venturacars.my/media/car_gallery/7.webp",
+    "https://admin.venturacars.my/media/car_gallery/8.webp",
+    "https://admin.venturacars.my/media/car_gallery/9.webp",
+    "https://admin.venturacars.my/media/car_images/ChatGPT_Image_May_22_2026_01_32_17_PM.png"
+   ],
+   "url": "https://www.venturacars.my/cars/perodua-bezza",
+   "brand": {
+    "@type": "Brand",
+    "name": "Perodua"
+   },
+   "category": "Car Rental",
+   "color": "Garnet Red, Granite Grey, Electric Blue",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Seating Capacity",
+     "value": "5"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Fuel Type",
+     "value": "Petrol"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Transmission",
+     "value": "Automatic"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.venturacars.my/cars/perodua-bezza",
+    "priceCurrency": "MYR",
+    "price": 120,
+    "priceValidUntil": "2027-03-17",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 120,
+     "priceCurrency": "MYR",
+     "unitCode": "DAY",
+     "referenceQuantity": {
+      "@type": "QuantitativeValue",
+      "value": 1,
+      "unitCode": "DAY"
+     }
+    },
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://www.venturacars.my/#business"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Perodua Bezza",
+     "item": "https://www.venturacars.my/cars/perodua-bezza"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carDetail": {
+   "type": "Sedan",
+   "title": "Perodua Bezza",
+   "seats": 5,
+   "fuelType": "Petrol",
+   "years": "2025, 2026",
+   "colorGroups": [
+    {
+     "color": "Garnet Red",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/VQQ_1.png",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/VQQ_1.png"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/1.png",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/1.png"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/2.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/2.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/3.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/3.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/4.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/4.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/5.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/5.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/7.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/7.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/8.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/8.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/8_2PVdlXo.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/8_2PVdlXo.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/9.jpg",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/9.jpg"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/10.png",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/10.png"
+      }
+     ]
+    },
+    {
+     "color": "Granite Grey",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/1_4PKvGSw.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/1_4PKvGSw.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/2.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/2.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/3.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/3.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/4.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/4.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/5.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/5.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/6.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/6.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/7.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/7.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/8.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/8.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/9.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/9.webp"
+      }
+     ]
+    },
+    {
+     "color": "Electric Blue",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/ChatGPT_Image_May_22_2026_01_32_17_PM.png",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/ChatGPT_Image_May_22_2026_01_32_17_PM.png"
+      }
+     ]
+    }
+   ],
+   "alt": "Perodua Bezza",
+   "priceRM": 120,
+   "slug": "perodua-bezza",
+   "initialColor": "$undefined"
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Perodua Bezza</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-myvi\">Perodua Myvi <span class=\"text-gray-500\">— RM120/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/honda-city-1-5l-rs\">Honda City 1.5l RS <span class=\"text-gray-500\">— RM150/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+}

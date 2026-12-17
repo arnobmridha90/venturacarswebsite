@@ -1,0 +1,168 @@
+{
+ "route": "/faq",
+ "head": {
+  "title": "Car Rental FAQ | Documents, Deposit & Pricing | Ventura",
+  "description": "Answers to common questions about renting a car with Ventura — booking, requirements, pricing, and more.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Car Rental FAQ | Documents, Deposit & Pricing | Ventura",
+  "og:description": "Answers to common questions about renting a car with Ventura — booking, requirements, pricing, and more.",
+  "og:url": "https://www.venturacars.my/faq",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "og:image:alt": "Car Rental FAQ | Documents, Deposit & Pricing | Ventura",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Car Rental FAQ | Documents, Deposit & Pricing | Ventura",
+  "twitter:description": "Answers to common questions about renting a car with Ventura — booking, requirements, pricing, and more.",
+  "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
+  "twitter:image:alt": "Car Rental FAQ | Documents, Deposit & Pricing | Ventura",
+  "canonical": "https://www.venturacars.my/faq"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What documents are required to rent a car?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will need a valid driving licence and an identity document (NRIC or passport). International customers must present a valid international driving permit or a licence accepted in Malaysia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I make a booking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Booking with Ventura is simple. Just message us on WhatsApp, share your rental dates and location, and our team will confirm availability and pricing quickly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a security deposit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, a refundable security deposit is required before vehicle collection. The amount depends on the car model and rental duration. The deposit is returned after the vehicle is inspected upon return."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are your rental prices transparent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Absolutely. Our prices are clear and upfront, with no hidden charges. Any additional costs will always be communicated before confirmation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is insurance included in the rental?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, all our vehicles come with basic insurance coverage in line with Malaysian regulations. Excess applies in the event of an accident or damage. Optional excess reduction may be available."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is your fuel policy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vehicles are provided with a specific fuel level and must be returned at the same level. Fuel charges may apply if the car is returned with less fuel."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What payment methods do you accept?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We accept credit cards, debit cards, online banking transfers, e-wallets (Touch 'n Go), and cash in RM. Pay your deposit to secure the booking."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if the car breaks down during my rental?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Call us immediately on +60 173167403. We provide 24/7 roadside assistance and will try to provide a solution or replacement with no additional charges!"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "FAQ",
+     "item": "https://www.venturacars.my/faq"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "faq": {
+   "faqs": [
+    {
+     "id": 2,
+     "question": "What documents are required to rent a car?",
+     "answer": "You will need a valid driving licence and an identity document (NRIC or passport). International customers must present a valid international driving permit or a licence accepted in Malaysia.",
+     "serial": 1
+    },
+    {
+     "id": 3,
+     "question": "How do I make a booking?",
+     "answer": "Booking with Ventura is simple. Just message us on WhatsApp, share your rental dates and location, and our team will confirm availability and pricing quickly.",
+     "serial": 2
+    },
+    {
+     "id": 4,
+     "question": "Is there a security deposit?",
+     "answer": "Yes, a refundable security deposit is required before vehicle collection. The amount depends on the car model and rental duration. The deposit is returned after the vehicle is inspected upon return.",
+     "serial": 3
+    },
+    {
+     "id": 5,
+     "question": "Are your rental prices transparent?",
+     "answer": "Absolutely. Our prices are clear and upfront, with no hidden charges. Any additional costs will always be communicated before confirmation.",
+     "serial": 4
+    },
+    {
+     "id": 6,
+     "question": "Is insurance included in the rental?",
+     "answer": "Yes, all our vehicles come with basic insurance coverage in line with Malaysian regulations. Excess applies in the event of an accident or damage. Optional excess reduction may be available.",
+     "serial": 5
+    },
+    {
+     "id": 7,
+     "question": "What is your fuel policy?",
+     "answer": "Vehicles are provided with a specific fuel level and must be returned at the same level. Fuel charges may apply if the car is returned with less fuel.",
+     "serial": 6
+    },
+    {
+     "id": 8,
+     "question": "What payment methods do you accept?",
+     "answer": "We accept credit cards, debit cards, online banking transfers, e-wallets (Touch 'n Go), and cash in RM. Pay your deposit to secure the booking.",
+     "serial": 7
+    },
+    {
+     "id": 9,
+     "question": "What if the car breaks down during my rental?",
+     "answer": "Call us immediately on +60 173167403. We provide 24/7 roadside assistance and will try to provide a solution or replacement with no additional charges!",
+     "serial": 8
+    }
+   ]
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8\"><p class=\"text-center text-gray-500 text-sm mb-6\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/\">Home</a><span class=\"mx-2\">/</span><span class=\"text-white\">FAQ</span></p></div><div data-island=\"faq\"></div></div></main>"
+}

@@ -1,0 +1,185 @@
+{
+ "route": "/cars/toyota-vios-g-spec-hev/attitude-black",
+ "head": {
+  "title": "Toyota Vios G Spec HEV Rental KL | From RM200/day | Ventura Car Rental",
+  "description": "Rent a Toyota Vios G Spec HEV in Kuala Lumpur from RM200/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "robots": "index, follow",
+  "googlebot": "index, follow, max-image-preview:large",
+  "og:title": "Toyota Vios G Spec HEV Rental KL | From RM200/day | Ventura Car Rental",
+  "og:description": "Rent a Toyota Vios G Spec HEV in Kuala Lumpur from RM200/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "og:url": "https://www.venturacars.my/cars/toyota-vios-g-spec-hev",
+  "og:site_name": "Ventura Car Rental",
+  "og:locale": "en_MY",
+  "og:image": "https://admin.venturacars.my/media/car_images/IMG_6679.jpeg",
+  "og:image:alt": "Toyota Vios G Spec HEV Rental KL | From RM200/day | Ventura Car Rental",
+  "og:type": "website",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Toyota Vios G Spec HEV Rental KL | From RM200/day | Ventura Car Rental",
+  "twitter:description": "Rent a Toyota Vios G Spec HEV in Kuala Lumpur from RM200/day with Ventura. Doorstep delivery across KL, Shah Alam, Subang & KLIA. Book instantly on WhatsApp.",
+  "twitter:image": "https://admin.venturacars.my/media/car_images/IMG_6679.jpeg",
+  "twitter:image:alt": "Toyota Vios G Spec HEV Rental KL | From RM200/day | Ventura Car Rental",
+  "canonical": "https://www.venturacars.my/cars/toyota-vios-g-spec-hev"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "Toyota Vios G Spec HEV",
+   "sku": "toyota-vios-g-spec-hev",
+   "description": "Rent the Toyota Vios G Spec HEV from Ventura Car Rental Malaysia — 5-seater sedan, other, automatic. Daily, weekly, and monthly rates available.",
+   "image": [
+    "https://admin.venturacars.my/media/car_images/IMG_6679.jpeg",
+    "https://admin.venturacars.my/media/car_images/img_1.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_1.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_2.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_3.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_4.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_5.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_6.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_7.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_9.webp",
+    "https://admin.venturacars.my/media/car_gallery/img_10.webp"
+   ],
+   "url": "https://www.venturacars.my/cars/toyota-vios-g-spec-hev",
+   "brand": {
+    "@type": "Brand",
+    "name": "Toyota"
+   },
+   "category": "Car Rental",
+   "color": "Attitude Black, Celestite Grey Metallic",
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Seating Capacity",
+     "value": "5"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Fuel Type",
+     "value": "Other"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Transmission",
+     "value": "Automatic"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "url": "https://www.venturacars.my/cars/toyota-vios-g-spec-hev",
+    "priceCurrency": "MYR",
+    "price": 200,
+    "priceValidUntil": "2027-03-17",
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": 200,
+     "priceCurrency": "MYR",
+     "unitCode": "DAY",
+     "referenceQuantity": {
+      "@type": "QuantitativeValue",
+      "value": 1,
+      "unitCode": "DAY"
+     }
+    },
+    "availability": "https://schema.org/InStock",
+    "seller": {
+     "@id": "https://www.venturacars.my/#business"
+    }
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.venturacars.my/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Cars",
+     "item": "https://www.venturacars.my/cars"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Toyota Vios G Spec HEV",
+     "item": "https://www.venturacars.my/cars/toyota-vios-g-spec-hev"
+    }
+   ]
+  }
+ ],
+ "islands": {
+  "carDetail": {
+   "type": "Sedan",
+   "title": "Toyota Vios G Spec HEV",
+   "seats": 5,
+   "fuelType": "Other",
+   "years": "2026",
+   "colorGroups": [
+    {
+     "color": "Black",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/IMG_6679.jpeg",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/IMG_6679.jpeg"
+      }
+     ]
+    },
+    {
+     "color": "celestite grey metallic",
+     "images": [
+      {
+       "original": "https://admin.venturacars.my/media/car_images/img_1.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_images/img_1.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_1.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_1.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_2.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_2.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_3.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_3.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_4.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_4.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_5.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_5.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_6.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_6.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_7.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_7.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_9.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_9.webp"
+      },
+      {
+       "original": "https://admin.venturacars.my/media/car_gallery/img_10.webp",
+       "thumbnail": "https://admin.venturacars.my/media/car_gallery/img_10.webp"
+      }
+     ]
+    }
+   ],
+   "alt": "Toyota Vios G Spec HEV",
+   "priceRM": 200,
+   "slug": "toyota-vios-g-spec-hev",
+   "initialColor": "Black"
+  }
+ },
+ "main": "<main class=\"min-h-screen bg-black\"><div class=\"container mx-auto px-6 md:px-10 lg:px-4 py-12 md:py-20 lg:py-24\"><div class=\"mt-12 md:mt-8 mb-8 text-sm text-gray-400 text-center\"><a class=\"hover:text-white active:text-white transition-colors\" href=\"/cars\">Cars</a><span class=\"mx-2\">/</span><span class=\"text-gray-300\">Toyota Vios G Spec HEV</span></div><div data-island=\"carDetail\"></div><div class=\"mt-16 pt-10 border-t border-white/5\"><h2 class=\"text-gray-500 text-xs uppercase tracking-wide mb-4 text-center\">Compare with other models</h2><div class=\"flex flex-wrap justify-center gap-3\"><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/toyota-vios-g-spec\">Toyota Vios G Spec <span class=\"text-gray-500\">— RM160/day</span></a><a class=\"px-4 py-2.5 rounded-full bg-[#151515] border border-white/10 text-gray-300 text-sm hover:border-[var(--primary-red)] active:border-[var(--primary-red)] hover:text-white active:text-white transition-colors\" href=\"/cars/perodua-alza\">Perodua Alza <span class=\"text-gray-500\">— RM200/day</span></a></div></div><div class=\"mt-8 text-center\"><a class=\"text-gray-400 hover:text-white active:text-white transition-colors text-sm\" href=\"/cars\">← Back to all cars</a></div></div></main>"
+}
