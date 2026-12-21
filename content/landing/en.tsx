@@ -270,3 +270,82 @@ export const bukitBintang: Landing = {
     { question: "How do I pay for tolls?", answer: "Malaysian highways use Touch 'n Go. Keep a Touch 'n Go card or e-wallet with credit for tolls and parking." },
   ],
 };
+
+export const prices: Landing = {
+  path: "/car-rental-prices",
+  breadcrumb: "Prices and Fees",
+  eyebrow: "Prices 2026",
+  h1: "Car Rental Prices in Kuala Lumpur",
+  intro: (
+    <p>
+      Ventura rents self-drive cars in Kuala Lumpur and Klang Valley from <strong>RM120 a day</strong>. Perodua Myvi and Bezza RM120, Honda City 1.5L RS
+      RM150, Toyota Vios RM160, Toyota Vios hybrid and Perodua Alza RM200, Perodua Aruz RM220. Delivery from RM20, KLIA airport RM120. No hidden charges.
+    </p>
+  ),
+  sections: [
+    {
+      heading: "What the daily price includes",
+      body: (
+        <ul>
+          <li>The car, cleaned and checked before every rental.</li>
+          <li>Basic insurance in line with Malaysian regulations (excess applies in an accident; optional excess reduction may be available).</li>
+          <li>24/7 roadside assistance on +60 17-316 7403, with a replacement car where needed at no extra charge.</li>
+          <li>Driving anywhere in Malaysia.</li>
+        </ul>
+      ),
+    },
+    {
+      heading: "Delivery and collection fees",
+      body: (
+        <>
+          <p>Pick up the car from us, or we bring it to your home, hotel or office and collect it at the end:</p>
+          <Delivery />
+        </>
+      ),
+    },
+    {
+      heading: "Deposit",
+      body: (
+        <p>
+          A refundable security deposit is paid before collection. The amount depends on the car and how long you rent, and we tell you with your quote. It
+          is refunded after the car is returned and inspected. See <Link href="/blog/car-rental-deposit-malaysia-how-it-works">how the deposit works</Link>.
+        </p>
+      ),
+    },
+    {
+      heading: "Weekly and monthly rental",
+      body: (
+        <p>
+          Longer rentals cost less per day. Monthly prices depend on the car and the dates, so ask us for a quote on WhatsApp. See{" "}
+          <Link href="/monthly-car-rental-kuala-lumpur">monthly car rental in Kuala Lumpur</Link>.
+        </p>
+      ),
+    },
+    {
+      heading: "What you pay during the rental",
+      body: (
+        <ul>
+          <li>Fuel: return the car with the same fuel level you received (all cars use RON95).</li>
+          <li>Tolls and parking (tolls are cashless: Touch &apos;n Go, RFID or card).</li>
+          <li>Any traffic fines or summonses during the rental.</li>
+        </ul>
+      ),
+    },
+    {
+      heading: "Documents and payment",
+      body: (
+        <p>
+          Bring an IC (MyKad) or passport and a valid driving licence; visitors need a licence accepted in Malaysia or an International Driving Permit. We
+          accept credit and debit cards, online banking, Touch &apos;n Go eWallet and cash in ringgit.
+        </p>
+      ),
+    },
+  ],
+  faqs: [
+    { question: "How much does it cost to rent a car in Kuala Lumpur?", answer: "At Ventura, from RM120 a day for a Perodua Myvi or Bezza, RM150 for a Honda City 1.5L RS, RM160 for a Toyota Vios, RM200 for a Toyota Vios hybrid or Perodua Alza and RM220 for a Perodua Aruz." },
+    { question: "How much is car delivery to KLIA?", answer: "RM120 each way to KLIA or klia2." },
+    { question: "How much is delivery within Kuala Lumpur?", answer: "RM20 up to 5 km from the pick-up point, RM40 for 5 to 20 km, and RM40 plus RM1.75 per extra km beyond 20 km." },
+    { question: "Is there a deposit?", answer: "Yes, a refundable security deposit that depends on the car and rental length. It is returned after the car is inspected." },
+    { question: "Are there hidden charges?", answer: "No. Any extra cost, such as delivery, is told to you before you confirm." },
+  ],
+};

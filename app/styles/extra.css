@@ -13,3 +13,8 @@
 /* Utility classes used by the new SEO sections that the old CSS build did not contain. */
 @media (min-width:48rem){.md\:mb-10{margin-bottom:calc(var(--spacing)*10)}.md\:mt-20{margin-top:calc(var(--spacing)*20)}.md\:mt-5{margin-top:calc(var(--spacing)*5)}}
 @media (min-width:64rem){.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Tables inside guides */
+.blog-content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.875rem;display:block;overflow-x:auto}
+.blog-content th,.blog-content td{border:1px solid #ffffff1a;padding:.6rem .8rem;text-align:left;vertical-align:top}
+.blog-content thead th{background:#212325;color:#fff;font-weight:600}

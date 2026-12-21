@@ -19,6 +19,7 @@ const menuLinks = [
   { name: "FAQ", href: "/faq" },
   { name: "Car Rental at KLIA", href: "/car-rental-klia" },
   { name: "Monthly Car Rental", href: "/monthly-car-rental-kuala-lumpur" },
+  { name: "Prices & Fees", href: "/car-rental-prices" },
   { name: "Privacy Policy & Data Deletion", href: "/privacy-policy" },
   { name: "Contact Us", href: WHATSAPP_URL },
 ];
