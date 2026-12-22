@@ -40,12 +40,12 @@ ${cars}
 - Refundable security deposit, paid before collection; amount depends on the car and rental length; refunded after the car is returned and inspected.
 - Documents: MyKad (NRIC) or passport, and a valid driving licence; visitors need a licence accepted in Malaysia or an International Driving Permit.
 - Payment: credit and debit cards, online banking, Touch 'n Go eWallet, cash (MYR).
-- Insurance: not included in the rent, and the rent does not automatically cover damage.
+- Damage: the rent does not automatically cover damage to the car; renters must report any accident or damage immediately.
 - 24/7 roadside assistance with replacement car where needed.
 - Fuel: same-level policy; all cars use RON95.
 - Tolls, parking and traffic fines during the rental are paid by the renter.
 - Extensions must be requested at least 12 hours before the rental ends.
-- Monthly rental: lower daily rate than daily rental; road tax and servicing included; insurance not included; quote on WhatsApp.
+- Monthly rental: lower daily rate than daily rental; road tax and servicing included; quote on WhatsApp.
 
 ## Main pages
 - [Home](${SITE_URL}/): car rental in Kuala Lumpur

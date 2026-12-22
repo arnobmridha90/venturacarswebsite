@@ -120,7 +120,7 @@ export const monthly: Landing = {
       body: (
         <p>
           Every rental includes 24/7 roadside help. We take care of servicing, so you do not pay for maintenance. You drive, fill up the petrol and pay your
-          own tolls and parking. The rent does not include insurance and does not automatically cover damage.
+          own tolls and parking. The rent does not automatically cover damage to the car.
         </p>
       ),
     },
@@ -290,7 +290,7 @@ export const prices: Landing = {
           <li>The car, cleaned and checked before every rental.</li>
           <li>24/7 roadside assistance on +60 17-316 7403, with a replacement car where needed at no extra charge.</li>
           <li>Driving anywhere in Malaysia.</li>
-          <li>Not included: insurance. The rent does not automatically cover damage.</li>
+          <li>Not included: damage to the car. The rent does not automatically cover it.</li>
         </ul>
       ),
     },
