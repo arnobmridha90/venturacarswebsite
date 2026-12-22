@@ -65,8 +65,8 @@ function GoogleRating() {
           <div className="relative w-8 h-8 md:w-14 md:h-14 mb-2 md:mb-4 opacity-60">
             <Image src="/icons/home/google.svg" alt="Google" fill className="object-contain" />
           </div>
-          <p className="text-white text-sm md:text-xl font-medium mb-1 md:mb-2">Trusted on Google</p>
-          <p className="text-gray-500 text-xs md:text-sm max-w-xs">Rated by real renters across Malaysia.</p>
+          <p className="text-white text-sm md:text-xl font-medium mb-1 md:mb-2">Reviews on Google</p>
+          <p className="text-gray-500 text-xs md:text-sm max-w-xs">Search for Ventura Car Rental on Google to read what renters say.</p>
         </>
       )}
     </div>
@@ -93,7 +93,7 @@ export default function HappyCustomers() {
               Happy Customers
             </span>
             <h2 className="text-xl md:text-5xl font-bold text-white tracking-tight mb-2 md:mb-4">
-              Loved by Renters <span className="text-[var(--primary-red)]">Across Malaysia</span>
+              Photos from <span className="text-[var(--primary-red)]">Our Renters</span>
             </h2>
             <p className="text-white/60 text-xs md:text-base max-w-md mb-4 md:mb-8">
               Clean cars, easy pickup, and fast WhatsApp support. See the photos from real customers who&apos;ve driven with Ventura.

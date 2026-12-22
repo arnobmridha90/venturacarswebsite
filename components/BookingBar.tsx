@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useBooking } from "./BookingContext";
@@ -76,6 +77,7 @@ export default function BookingBar() {
                 inputMode="numeric"
                 placeholder="Your Phone Number"
                 aria-label="Your phone number"
+                aria-invalid={err.phone}
                 value={phoneNumber}
                 onChange={(e) => {
                   setPhoneNumber(e.target.value.replace(/\D/g, ""));
@@ -98,7 +100,11 @@ export default function BookingBar() {
           </button>
         </div>
         <div className="flex flex-col md:flex-row gap-2 md:gap-6 px-6 mt-2">
-          {err.dates && <p className="text-red-500 text-xs">Please select both dates.</p>}
+          {err.dates && <p role="alert" className="text-red-400 text-xs">Please select both dates.</p>}
+          {err.phone && <p role="alert" className="text-red-400 text-xs">Please enter your phone number.</p>}
+          <p className="text-gray-400 text-xs">
+            Your number is only used to fill in your booking form. <Link className="legal-link" href="/privacy-policy">Privacy</Link>
+          </p>
         </div>
       </div>
     </div>

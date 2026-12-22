@@ -4,7 +4,7 @@ export const revalidate = 21600; // refresh the rating every 6 hours
 
 /**
  * Google rating for the home page box. Needs GOOGLE_PLACES_API_KEY and GOOGLE_PLACE_ID
- * (Places API with billing on). Without them the box shows "Trusted on Google", as the old site did.
+ * (Places API with billing on). Without them the box shows a plain "Reviews on Google" note with no rating.
  */
 export async function GET() {
   const key = process.env.GOOGLE_PLACES_API_KEY;

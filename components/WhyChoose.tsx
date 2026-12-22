@@ -5,7 +5,7 @@ import { useInView } from "./useInView";
 
 const items = [
   { icon: FaCarSide, title: "Clean & Well Maintained Cars", description: "We ensure every car is clean, safe and in top condition." },
-  { icon: FaTag, title: "Affordable Rates", description: "Best prices in the market with no hidden charges." },
+  { icon: FaTag, title: "Affordable Rates", description: "Clear daily rates, with any extra cost told to you before you confirm." },
   { icon: FaCalendarCheck, title: "Flexible Rentals", description: "Daily, weekly or monthly. Choose what suits you best." },
   { icon: FaMobileScreenButton, title: "Easy Booking", description: "Simple booking process via WhatsApp. Fast & hassle-free." },
   { icon: FaHeadset, title: "Support 24/7", description: "We're here for you anytime, anywhere. Drive with peace of mind." },
