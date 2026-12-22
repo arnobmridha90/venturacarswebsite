@@ -7,6 +7,7 @@ import "./styles/extra.css";
 import Navbar from "@/components/Navbar";
 import ScrollTop from "@/components/ScrollTop";
 import Analytics from "@/components/Analytics";
+import { Analytics as VisitCounter } from "@vercel/analytics/next";
 import JsonLd from "@/components/JsonLd";
 import { BookingProvider } from "@/components/BookingContext";
 import { SITE_URL } from "@/lib/site";
@@ -31,6 +32,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${poppins.variable} font-poppins antialiased`}>
         <JsonLd data={organization} />
         <Analytics />
+        {/* Counts every visit without cookies, so it does not wait for the cookie banner. Needs Web Analytics turned on in the Vercel project. */}
+        <VisitCounter />
         <BookingProvider>
           <Navbar />
           {children}

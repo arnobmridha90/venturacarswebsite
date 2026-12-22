@@ -12,7 +12,7 @@ export default function CookieBanner({ focus, onChoose }: { focus: boolean; onCh
   return (
     <section ref={ref} tabIndex={-1} aria-label="Cookie choices" className="cookie-banner">
       <p>
-        With your OK, we use Google, Meta and Ahrefs tools to count visits and measure our ads. They set cookies and see your IP address.
+        With your OK, we use Google, Meta and Ahrefs tools to see how visitors use the site and measure our ads. They set cookies and see your IP address.
         The site works the same if you say no. <Link href="/privacy-policy#cookies">Cookie policy</Link>
       </p>
       <div>

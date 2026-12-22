@@ -36,3 +36,4 @@ div:has(>input[type=datetime-local]:focus-visible){outline:2px solid #fff;outlin
 .placeholder-gray-500::placeholder{color:#98a1b0}
 /* The brand red (#96231d) is too dark to read as text on black (2.5:1). Text and icons use a lighter red; buttons keep the brand red. */
 .text-\[var\(--primary-red\)\]{color:#e8564d}
+.blog-content a{color:#e8564d}
