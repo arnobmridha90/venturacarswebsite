@@ -5,7 +5,7 @@ const areas = [
   { href: "/car-rental-bukit-bintang", title: "Bukit Bintang & KLCC", text: "Delivered to your hotel or condo lobby in the city centre." },
   { href: "/car-rental-petaling-jaya", title: "Petaling Jaya", text: "Doorstep delivery to SS2, Damansara, Kelana Jaya and more." },
   { href: "/car-rental-prices", title: "Prices and fees", text: "Every car, delivery fee and deposit rule on one page." },
-  { href: "/monthly-car-rental-kuala-lumpur", title: "Monthly rental", text: "Long-term rental with insurance and servicing included." },
+  { href: "/monthly-car-rental-kuala-lumpur", title: "Monthly rental", text: "Long-term rental with road tax and servicing included." },
 ];
 
 /** Short text block with links to the area pages, so the home page explains what we do in words too. */

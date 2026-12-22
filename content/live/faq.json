@@ -62,7 +62,7 @@
      "name": "Is insurance included in the rental?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, all our vehicles come with basic insurance coverage in line with Malaysian regulations. Excess applies in the event of an accident or damage. Optional excess reduction may be available."
+      "text": "No. The rent does not include insurance and does not automatically cover any damage. If you have an accident or the car is damaged, tell us immediately. Ask us on WhatsApp before you book if you have questions about this."
      }
     },
     {
@@ -140,7 +140,7 @@
     {
      "id": 6,
      "question": "Is insurance included in the rental?",
-     "answer": "Yes, all our vehicles come with basic insurance coverage in line with Malaysian regulations. Excess applies in the event of an accident or damage. Optional excess reduction may be available.",
+     "answer": "No. The rent does not include insurance and does not automatically cover any damage. If you have an accident or the car is damaged, tell us immediately. Ask us on WhatsApp before you book if you have questions about this.",
      "serial": 5
     },
     {

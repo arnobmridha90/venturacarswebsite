@@ -9,7 +9,7 @@ export const ms: Landing = {
   h1: "Kereta Sewa Kuala Lumpur",
   intro: (
     <p>
-      Sewa kereta di Kuala Lumpur dan Petaling Jaya dari RM120 sehari. Kereta bersih, harga jelas tanpa caj tersembunyi, insurans asas termasuk dan kami
+      Sewa kereta di Kuala Lumpur dan Petaling Jaya dari RM120 sehari. Kereta bersih, harga jelas tanpa caj tersembunyi dan kami
       hantar kereta terus ke rumah, pejabat atau hotel anda. Tempah dengan mudah melalui WhatsApp.
     </p>
   ),
@@ -93,7 +93,7 @@ export const zh: Landing = {
   h1: "吉隆坡自驾租车",
   intro: (
     <p>
-      在吉隆坡和八打灵再也自驾租车，每天RM120起。车辆干净，价格透明，含基本保险，可送车到您的家、办公室、酒店或机场。通过WhatsApp即可轻松预订。
+      在吉隆坡和八打灵再也自驾租车，每天RM120起。车辆干净，价格透明，可送车到您的家、办公室、酒店或机场。通过WhatsApp即可轻松预订。
     </p>
   ),
   sections: [
