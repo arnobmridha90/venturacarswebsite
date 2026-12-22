@@ -99,7 +99,7 @@ export const monthly: Landing = {
   h1: "Monthly Car Rental in Kuala Lumpur",
   intro: (
     <p>
-      Need a car for a month or longer? Rent a Myvi, Bezza, City, Vios, Alza or Aruz by the month in Kuala Lumpur and Petaling Jaya. Insurance and roadside
+      Need a car for a month or longer? Rent a Myvi, Bezza, City, Vios, Alza or Aruz by the month in Kuala Lumpur and Petaling Jaya. Servicing and roadside
       help are included and we deliver the car to your door. Ask us on WhatsApp for a monthly quote.
     </p>
   ),
@@ -119,8 +119,8 @@ export const monthly: Landing = {
       heading: "What is included",
       body: (
         <p>
-          Every rental includes basic insurance and 24/7 roadside help. We take care of servicing, so you do not pay for maintenance. You drive, fill up the
-          petrol and pay your own tolls and parking.
+          Every rental includes 24/7 roadside help. We take care of servicing, so you do not pay for maintenance. You drive, fill up the petrol and pay your
+          own tolls and parking. The rent does not automatically cover damage to the car.
         </p>
       ),
     },
@@ -288,9 +288,9 @@ export const prices: Landing = {
       body: (
         <ul>
           <li>The car, cleaned and checked before every rental.</li>
-          <li>Basic insurance in line with Malaysian regulations (excess applies in an accident; optional excess reduction may be available).</li>
           <li>24/7 roadside assistance on +60 17-316 7403, with a replacement car where needed at no extra charge.</li>
           <li>Driving anywhere in Malaysia.</li>
+          <li>Not included: damage to the car. The rent does not automatically cover it.</li>
         </ul>
       ),
     },

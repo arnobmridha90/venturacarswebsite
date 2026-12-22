@@ -2,11 +2,11 @@
  "route": "/blog/first-time-car-rental-guide-malaysia",
  "head": {
   "title": "A First-Timer's Guide to Renting a Car in Malaysia | Ventura",
-  "description": "Everything first-time renters need to know about car rental in Malaysia: required documents, deposits, insurance basics, and pickup logistics.",
+  "description": "Everything first-time renters need to know about car rental in Malaysia: required documents, deposits, and pickup logistics.",
   "robots": "index, follow",
   "googlebot": "index, follow, max-image-preview:large",
   "og:title": "A First-Timer's Guide to Renting a Car in Malaysia | Ventura",
-  "og:description": "Everything first-time renters need to know about car rental in Malaysia: required documents, deposits, insurance basics, and pickup logistics.",
+  "og:description": "Everything first-time renters need to know about car rental in Malaysia: required documents, deposits, and pickup logistics.",
   "og:url": "https://www.venturacars.my/blog/first-time-car-rental-guide-malaysia",
   "og:site_name": "Ventura Car Rental",
   "og:locale": "en_MY",
@@ -16,7 +16,7 @@
   "article:published_time": "2026-07-15",
   "twitter:card": "summary_large_image",
   "twitter:title": "A First-Timer's Guide to Renting a Car in Malaysia | Ventura",
-  "twitter:description": "Everything first-time renters need to know about car rental in Malaysia: required documents, deposits, insurance basics, and pickup logistics.",
+  "twitter:description": "Everything first-time renters need to know about car rental in Malaysia: required documents, deposits, and pickup logistics.",
   "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
   "twitter:image:alt": "A First-Timer's Guide to Renting a Car in Malaysia | Ventura",
   "canonical": "https://www.venturacars.my/blog/first-time-car-rental-guide-malaysia"

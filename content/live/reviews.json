@@ -1,23 +1,23 @@
 {
  "route": "/reviews",
  "head": {
-  "title": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "title": "Customer Photos | Ventura Car Rental Kuala Lumpur",
   "description": "Browse photos from real Ventura Car Rental customers picking up their cars across Malaysia — from KLIA arrivals to city drives.",
   "robots": "index, follow",
   "googlebot": "index, follow, max-image-preview:large",
-  "og:title": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "og:title": "Customer Photos | Ventura Car Rental Kuala Lumpur",
   "og:description": "Browse photos from real Ventura Car Rental customers picking up their cars across Malaysia — from KLIA arrivals to city drives.",
   "og:url": "https://www.venturacars.my/reviews",
   "og:site_name": "Ventura Car Rental",
   "og:locale": "en_MY",
   "og:image": "https://www.venturacars.my/images/hero-city-kl.png",
-  "og:image:alt": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "og:image:alt": "Customer Photos | Ventura Car Rental Kuala Lumpur",
   "og:type": "website",
   "twitter:card": "summary_large_image",
-  "twitter:title": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "twitter:title": "Customer Photos | Ventura Car Rental Kuala Lumpur",
   "twitter:description": "Browse photos from real Ventura Car Rental customers picking up their cars across Malaysia — from KLIA arrivals to city drives.",
   "twitter:image": "https://www.venturacars.my/images/hero-city-kl.png",
-  "twitter:image:alt": "5.0-Star Car Rental Reviews in Kuala Lumpur | Ventura",
+  "twitter:image:alt": "Customer Photos | Ventura Car Rental Kuala Lumpur",
   "canonical": "https://www.venturacars.my/reviews"
  },
  "jsonld": [

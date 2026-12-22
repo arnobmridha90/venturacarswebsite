@@ -286,7 +286,7 @@ export const blogPosts: BlogPost[] = [
     image: "https://admin.venturacars.my/media/car_images/IMG20260629162857.jpg",
     imageAlt: "Perodua Myvi for monthly rental in Kuala Lumpur",
     summary:
-      "A monthly rental is usually worth it if you need a car most days for one to twelve months, for example while working on a project, waiting for a new car or relocating to KL. It costs less per day than daily rental, has no down payment or loan, and insurance, road tax and servicing are on us.",
+      "A monthly rental is usually worth it if you need a car most days for one to twelve months, for example while working on a project, waiting for a new car or relocating to KL. It costs less per day than daily rental, has no down payment or loan, and road tax and servicing are on us.",
     html: `
 <h2>Who a monthly rental suits</h2>
 <ul>
@@ -300,17 +300,16 @@ export const blogPosts: BlogPost[] = [
 <p>Ride-hailing is great for a few trips a week. Once you commute daily, take children to school or drive between Petaling Jaya, Subang and the city every day, the fares add up quickly and you still wait at peak hours and in the rain. A monthly car gives you a fixed cost and lets you go when you want.</p>
 
 <h2>Monthly rental vs buying</h2>
-<p>Buying means a down payment, a hire-purchase loan of five to nine years, insurance and road tax every year, servicing, and selling the car later at a loss. If you are not sure you will stay more than a year or two, renting by the month avoids all of that.</p>
+<p>Buying means a down payment, a hire-purchase loan of five to nine years, road tax and insurance every year, servicing, and selling the car later at a loss. If you are not sure you will stay more than a year or two, renting by the month avoids the down payment, the loan, the road tax, the servicing and the resale.</p>
 
 <h2>What is included with Ventura</h2>
 <ul>
-<li>Insurance in line with Malaysian regulations (excess applies).</li>
 <li>Road tax and scheduled servicing.</li>
 <li>24/7 roadside assistance on +60 17-316 7403, with a replacement car where needed.</li>
 <li>Delivery and collection across Klang Valley (delivery fee by distance).</li>
 <li>Drive anywhere in Malaysia.</li>
 </ul>
-<p>You pay the monthly rent, a refundable deposit, fuel, tolls and parking.</p>
+<p>You pay the monthly rent, a refundable deposit, fuel, tolls and parking. The rent does not automatically cover damage to the car.</p>
 
 <h2>How much does it cost?</h2>
 <p>Daily rates start at RM120 (Myvi, Bezza). Monthly rates are lower per day than daily rental and depend on the car, the month and how long you stay. Ask for a quote with your dates on <a href="${WA}">WhatsApp</a> or see the <a href="/monthly-car-rental-kuala-lumpur">monthly rental page</a>.</p>
@@ -319,7 +318,7 @@ export const blogPosts: BlogPost[] = [
 <p>Under a week: daily rental or ride-hailing. One to twelve months of regular driving: monthly rental. Several years in Malaysia with a stable income: buying starts to make sense.</p>`,
     faqs: [
       { question: "Is monthly car rental cheaper than daily rental?", answer: "Yes. The monthly rate works out lower per day than the daily rate. Ventura gives monthly quotes on WhatsApp based on the car and dates." },
-      { question: "What is included in a Ventura monthly rental?", answer: "Insurance (excess applies), road tax, servicing, 24/7 roadside assistance and the option of delivery across Klang Valley. The renter pays fuel, tolls, parking and a refundable deposit." },
+      { question: "What is included in a Ventura monthly rental?", answer: "Road tax, servicing, 24/7 roadside assistance and the option of delivery across Klang Valley. The renter pays fuel, tolls, parking and a refundable deposit. The rent does not automatically cover damage to the car." },
       { question: "Can expats rent a car monthly in Kuala Lumpur?", answer: "Yes, with a passport and a driving licence accepted in Malaysia." },
     ],
     related: [

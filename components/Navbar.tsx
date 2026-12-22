@@ -70,6 +70,7 @@ export function Navbar() {
                 <FaChevronDown className={`w-2.5 h-2.5 transition-transform ${menu ? "rotate-180" : ""}`} />
               </button>
               <div
+                inert={!menu}
                 className={`absolute right-0 top-full mt-3 w-56 rounded-xl bg-[#111111] border border-white/10 p-2 shadow-xl origin-top-right transition-all duration-150 ${menu ? "opacity-100 scale-100 pointer-events-auto" : "opacity-0 scale-95 pointer-events-none"}`}
               >
                 {menuLinks.map((l) => (
@@ -94,19 +95,19 @@ export function Navbar() {
 
       <div className={`lg:hidden rounded-xl px-2 py-2 shadow-lg transition-all duration-300 ${shell}`}>
         <div className="flex items-center justify-between">
-          <Link href="/">
+          <Link href="/" aria-label="Ventura home page">
             <Image src="/logo-light.svg" alt="Ventura logo" width={120} height={36} priority className="h-7 w-auto" />
           </Link>
           <div className="flex items-center gap-2">
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="btn btn-rounded btn-glow">
               WhatsApp Us
             </a>
-            <button onClick={() => setOpen(!open)} className="text-white p-2 rounded-lg hover:bg-white/10 active:bg-white/10 transition-colors" aria-label="Toggle menu">
+            <button onClick={() => setOpen(!open)} className="text-white p-2 rounded-lg hover:bg-white/10 active:bg-white/10 transition-colors" aria-label="Toggle menu" aria-expanded={open}>
               {open ? <FaXmark className="w-6 h-6" /> : <FaBars className="w-6 h-6" />}
             </button>
           </div>
         </div>
-        <div className={`grid transition-all duration-300 ease-in-out ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
+        <div inert={!open} className={`grid transition-all duration-300 ease-in-out ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
           <div className="overflow-hidden">
             <div className="mt-4 space-y-3 border-t border-white/5 pt-4">
               {mainLinks.map((l) => (

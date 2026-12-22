@@ -1,15 +1,46 @@
 "use client";
 import Script from "next/script";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import CookieBanner from "./CookieBanner";
+import { clearTrackers, OPEN_COOKIE_SETTINGS, readConsent, saveConsent, type Consent } from "@/lib/consent";
 import { ADS_ID, AHREFS_KEY, GA4_ID, META_PIXEL_ID } from "@/lib/site";
 import { isWhatsAppHref, trackWhatsAppTap } from "@/lib/tracking";
 
 /**
  * GA4 (kept), Google Ads tag (new), Meta pixel (kept), Ahrefs analytics (kept).
+ * None of them load until the visitor accepts in the cookie banner; the choice can be changed from the footer.
  * Google AdSense from the old site is intentionally not loaded.
- * Every tap on a WhatsApp link anywhere on the site counts as an Ads conversion.
+ * Once accepted, every tap on a WhatsApp link anywhere on the site counts as an Ads conversion.
  */
 export default function Analytics() {
+  const [consent, setConsent] = useState<Consent | null>(null);
+  const [asking, setAsking] = useState(false);
+  const [reopened, setReopened] = useState(false);
+
+  useEffect(() => {
+    const saved = readConsent();
+    setConsent(saved);
+    setAsking(saved === null);
+    const reopen = () => {
+      setReopened(true);
+      setAsking(true);
+    };
+    window.addEventListener(OPEN_COOKIE_SETTINGS, reopen);
+    return () => window.removeEventListener(OPEN_COOKIE_SETTINGS, reopen);
+  }, []);
+
+  const choose = (c: Consent) => {
+    saveConsent(c);
+    setAsking(false);
+    if (consent === "all" && c === "necessary") {
+      // The scripts are already running on this page: clear what they stored and start again without them.
+      clearTrackers();
+      window.location.reload();
+      return;
+    }
+    setConsent(c);
+  };
+
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
       if (e.defaultPrevented || e.button !== 0) return;
@@ -33,6 +64,9 @@ export default function Analytics() {
 
   return (
     <>
+      {asking && <CookieBanner focus={reopened} onChoose={choose} />}
+      {consent === "all" && (
+        <>
       <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`} strategy="afterInteractive" />
       <Script id="google-analytics" strategy="afterInteractive">
         {`window.dataLayer = window.dataLayer || [];
@@ -47,6 +81,8 @@ fbq('init', '${META_PIXEL_ID}');
 fbq('track', 'PageView');`}
       </Script>
       <Script src="https://analytics.ahrefs.com/analytics.js" data-key={AHREFS_KEY} strategy="afterInteractive" />
+        </>
+      )}
     </>
   );
 }

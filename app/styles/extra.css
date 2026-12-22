@@ -18,3 +18,22 @@
 .blog-content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.875rem;display:block;overflow-x:auto}
 .blog-content th,.blog-content td{border:1px solid #ffffff1a;padding:.6rem .8rem;text-align:left;vertical-align:top}
 .blog-content thead th{background:#212325;color:#fff;font-weight:600}
+
+/* Cookie banner */
+.cookie-banner{position:fixed;z-index:60;left:1rem;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));max-width:46rem;margin-inline:auto;background:#151515;border:1px solid #ffffff33;border-radius:1rem;padding:1rem 1.25rem;box-shadow:0 20px 50px #000c;display:flex;flex-direction:column;gap:.875rem;color:#e5e7eb;font-size:.875rem;line-height:1.5}
+.cookie-banner:focus{outline:none}
+.cookie-banner a,.legal-link{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.cookie-banner>div{display:grid;grid-template-columns:1fr 1fr;gap:.625rem}
+.cookie-banner button{min-height:2.75rem;padding:0 1.5rem;border-radius:.625rem;border:1px solid #ffffff66;background:#2a2d30;color:#fff;font-weight:600;cursor:pointer}
+.cookie-banner button:hover{background:#3a3e42}
+@media (min-width:48rem){.cookie-banner{flex-direction:row;align-items:center}.cookie-banner>div{flex:none}}
+
+/* Keyboard focus is always visible, and small grey text meets WCAG AA (4.5:1) on the dark backgrounds. */
+:where(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #fff!important;outline-offset:3px}
+input[type=datetime-local]:focus-visible{opacity:0}
+div:has(>input[type=datetime-local]:focus-visible){outline:2px solid #fff;outline-offset:4px;border-radius:6px}
+.text-gray-500,.text-gray-600{color:#98a1b0}
+.placeholder-gray-500::placeholder{color:#98a1b0}
+/* The brand red (#96231d) is too dark to read as text on black (2.5:1). Text and icons use a lighter red; buttons keep the brand red. */
+.text-\[var\(--primary-red\)\]{color:#e8564d}
+.blog-content a{color:#e8564d}

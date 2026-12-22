@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Html from "./Html";
 import Footer from "./Footer";
+import CookieSettingsButton from "./CookieSettingsButton";
 import JsonLd from "./JsonLd";
 import CarsGrid from "./CarsGrid";
 import CarDetail, { type CarDetailProps } from "./CarDetail";
@@ -16,6 +17,7 @@ export default function LivePage({ page, before, after }: { page: Page; before?:
     carsGrid: i.carsGrid ? <CarsGrid hrefs={(i.carsGrid as { hrefs: string[] }).hrefs} /> : null,
     carDetail: i.carDetail ? <CarDetail {...(i.carDetail as unknown as CarDetailProps)} /> : null,
     bookingForm: <BookingForm />,
+    cookieSettings: <CookieSettingsButton className="legal-link" />,
     faq: i.faq ? <Faq faqs={(i.faq as { faqs: FaqItem[] }).faqs} /> : null,
     reviewPhotos: i.reviewPhotos ? <ReviewPhotos reviews={(i.reviewPhotos as { reviews: ReviewPhoto[] }).reviews} /> : null,
   };

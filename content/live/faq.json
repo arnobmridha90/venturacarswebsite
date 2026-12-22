@@ -59,10 +59,10 @@
     },
     {
      "@type": "Question",
-     "name": "Is insurance included in the rental?",
+     "name": "What happens if the car is damaged?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, all our vehicles come with basic insurance coverage in line with Malaysian regulations. Excess applies in the event of an accident or damage. Optional excess reduction may be available."
+      "text": "Tell us immediately about any accident or damage. The rent does not automatically cover damage, so please take good care of the car. Damage costs can be taken from your deposit. Ask us on WhatsApp before you book if you have questions about this."
      }
     },
     {
@@ -139,8 +139,8 @@
     },
     {
      "id": 6,
-     "question": "Is insurance included in the rental?",
-     "answer": "Yes, all our vehicles come with basic insurance coverage in line with Malaysian regulations. Excess applies in the event of an accident or damage. Optional excess reduction may be available.",
+     "question": "What happens if the car is damaged?",
+     "answer": "Tell us immediately about any accident or damage. The rent does not automatically cover damage, so please take good care of the car. Damage costs can be taken from your deposit. Ask us on WhatsApp before you book if you have questions about this.",
      "serial": 5
     },
     {

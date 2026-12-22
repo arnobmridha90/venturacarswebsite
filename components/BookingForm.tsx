@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { FaChevronDown, FaXmark } from "react-icons/fa6";
 import { useBooking } from "./BookingContext";
@@ -146,7 +147,7 @@ export default function BookingForm() {
                 </DateTimeInput>
               </div>
             </div>
-            {err.dates && <p className="text-red-500 text-xs mt-1">Please select both dates.</p>}
+            {err.dates && <p role="alert" className="text-red-400 text-xs mt-1">Please select both dates.</p>}
             <div className="flex flex-col gap-2">
               <label htmlFor="bf-name" className="text-white text-sm font-medium ml-1">Your Name</label>
               <div className={`flex items-center bg-transparent border rounded-xl px-4 py-3 focus-within:bg-[#212325] transition-all duration-300 group ${err.name ? "border-red-500" : "border-gray-600 focus-within:border-white/40"}`}>
@@ -167,7 +168,7 @@ export default function BookingForm() {
                   className="bg-transparent w-full text-white placeholder-gray-500 outline-none text-base"
                 />
               </div>
-              {err.name && <p className="text-red-500 text-xs">Name is required.</p>}
+              {err.name && <p role="alert" className="text-red-400 text-xs">Name is required.</p>}
             </div>
             <div className="flex flex-col gap-2">
               <label htmlFor="bf-phone" className="text-white text-sm font-medium ml-1">Your Phone Number</label>
@@ -198,6 +199,9 @@ export default function BookingForm() {
                 <button
                   type="button"
                   onClick={() => setOpen(!open)}
+                  onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
+                  aria-expanded={open}
+                  aria-label={car ? `Car: ${label(car)}. Change car` : "Choose your car"}
                   className="w-full bg-[#151515] border border-gray-700 rounded-xl px-4 py-3 flex items-center justify-between text-white hover:border-gray-500 active:border-gray-500 transition-colors"
                 >
                   <span className={car ? "text-white" : "text-gray-500"}>{car ? label(car) : "Choose Your Car"}</span>
@@ -206,17 +210,18 @@ export default function BookingForm() {
                 {open && (
                   <div className="absolute top-full left-0 right-0 mt-2 bg-[#2a2d30] border border-gray-700 rounded-xl shadow-xl overflow-y-auto max-h-72 z-30">
                     {cars.map((c) => (
-                      <div
+                      <button
+                        type="button"
                         key={c.id}
                         onClick={() => {
                           setSelectedCarId(c.id);
                           setOpen(false);
                           if (err.car) setErr((x) => ({ ...x, car: false }));
                         }}
-                        className="px-4 py-3 hover:bg-white/5 active:bg-white/5 cursor-pointer text-white text-sm border-b border-white/5 last:border-0"
+                        className="block w-full text-left px-4 py-3 hover:bg-white/5 active:bg-white/5 cursor-pointer text-white text-sm border-b border-white/5 last:border-0"
                       >
                         {label(c)}
-                      </div>
+                      </button>
                     ))}
                   </div>
                 )}
@@ -248,10 +253,15 @@ export default function BookingForm() {
                 )}
               </div>
             </div>
-            {err.car && <p className="text-red-500 text-xs -mt-4 text-center md:text-left">Please select a car.</p>}
+            {err.car && <p role="alert" className="text-red-400 text-xs -mt-4 text-center md:text-left">Please select a car.</p>}
             <button onClick={submit} className="w-full bg-[#e0312a] hover:bg-[#c92e2e] active:bg-[#c92e2e] text-white text-lg py-4 rounded-md transition-colors">
               Book Now
             </button>
+            <p className="text-gray-400 text-xs text-center">
+              We use your name and phone number only to arrange this rental. See our <Link className="legal-link" href="/privacy-policy">Privacy Policy</Link> and{" "}
+              <Link className="legal-link" href="/terms-and-conditions">Terms</Link>, including{" "}
+              <Link className="legal-link" href="/terms-and-conditions#refunds">refunds and cancellation</Link>.
+            </p>
             {sent && (
               <p className="text-gray-400 text-xs text-center" role="status">
                 Thank you. WhatsApp is opening with your booking details, just press send.
